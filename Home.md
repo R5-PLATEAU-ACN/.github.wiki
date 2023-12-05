@@ -35,7 +35,7 @@
 
 ## ユースケース開発の成果
 
-|No.|リポジトリ名|ユースケース名|ユースケース詳細|
+|No.|リポジトリ名|ユースケース名|詳細|
 |---|---|---|---|
 |1|[AMCI-Sample](https://github.com/Project-PLATEAU/AMCI-Sample)|UC21-004「大丸有　Area Management City Index（AMCI）」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc21-004/)|
 |2|[cesium-unreal](https://github.com/Project-PLATEAU/cesium-unreal)|UC22-030「防災エリアマネジメントDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-030/)|
